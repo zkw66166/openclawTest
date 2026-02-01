@@ -1,0 +1,16 @@
+{
+  "name": "pdf-bs-converter",
+  "version": "1.0.0",
+  "description": "A skill to convert PDF balance sheets to JSON format according to Chinese accounting standards",
+  "main": "SKILL.md",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["pdf", "balance-sheet", "json", "accounting", "finance", "ocr"],
+  "author": "OpenClaw Skill Creator",
+  "license": "MIT",
+  "dependencies": {
+    "pdfjs-dist": "^4.0.0",
+    "tesseract.js": "^5.0.0"
+  }
+}
